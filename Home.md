@@ -76,7 +76,7 @@ Una de nuestras motivaciones para usar Angular2 es que nunca lo habiamos usado, 
 
 Permite programar en TypeScript.
 
-## Desventajar
+### Desventajar
 
 - Angular 2 es más complicado de aprender que el 1 y Backbone por ejemplo.
 
