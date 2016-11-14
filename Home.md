@@ -80,4 +80,4 @@ Permite programar en TypeScript.
 
 - Angular 2 es más complicado de aprender que el 1 y Backbone por ejemplo.
 
-- Es un framework muy nuevo (que no extiendo de angular1 ) y por eso puede contener errores.
+- Es un framework muy nuevo (que no extiende de angular1 ) y por eso puede contener errores.
