@@ -7,12 +7,12 @@ En base a la prueba de concepto y análisis que realizamos para la etapa 1 decid
 - Bootstrap 3.3.7
 - Mongoosejs 3.2.10
 
-Para comenzar decidimos elegir un conjuntos de tecnologias que se estén utilizando mucho en la actualidad para la creación de aplicaciones web y aplicaciones móviles. A parte de las que mencionamos anteriormente tambien habiamos seleccionado a Backbone.js y AngularJS 1, las cuales terminados descartando de acuerdo a las ventajas que no proporcionaban las otras.
+Para comenzar decidimos elegir un conjuntos de tecnologías que se estén utilizando mucho en la actualidad para la creación de aplicaciones web y aplicaciones móviles. A parte de las que mencionamos anteriormente también habíamos seleccionado a Backbone.js y AngularJS 1, las cuales fueron descartadas de acuerdo a las ventajas que nos proporcionaban las otras.
 
 
 ## NodeJS
 
-Analizamos varios puntos a favor y encontra de utilizar NodeJS y decidimos utilizarlo para desarrollar el sistema principalmente por las ventaja que nos proporciona a diferencia de otros servidores como el Apache.
+Analizamos varios puntos a favor y en contra de utilizar NodeJS y decidimos utilizarlo para desarrollar el sistema, principalmente por las ventaja que nos proporciona a diferencia de otros servidores como el Apache.
 
 ### Ventajas
 
@@ -24,7 +24,7 @@ Analizamos varios puntos a favor y encontra de utilizar NodeJS y decidimos utili
 
 - Es una tecnología reciente, pero con una comunidad grande y que crece dia a dia.
 
-- Es utilizado en páginas web como  gmail o LinkedIn.
+- Es utilizado en páginas web como gmail o LinkedIn.
 
 - Cuando se hacen peticiones de muchos recursos a la misma vez, la filosofía de no bloquear hilos de node, permite atender a todas las peticiones de una forma más óptima.
 
@@ -46,7 +46,9 @@ Analizamos varios puntos a favor y encontra de utilizar NodeJS y decidimos utili
 
 ## MongoDB
 
-Ventajas
+Como base da datos decidimos utilizar MongoDB debido que actualmente se está utilizando mucho por las empresas y además se pueden obtener las siguientes ventajas.
+
+### Ventajas
 
 - Esquemas flexibles. Las colecciones en MongoDB poseen un esquema flexible, totalmente dinámico. Las colecciones no fuerzan a los documentos a poseer una determinada estructura.
 
