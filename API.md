@@ -1,7 +1,7 @@
 ## Respuesta Encuesta
 
-/api/publica/respuestas/encuesta/detalle?token=
-/api/publica/respuestas/encuesta/actualizar-respuestas?id=
+/api/publica/respuestas/encuesta/detalle?token=  
+/api/publica/respuestas/encuesta/actualizar-respuestas?id=  
 /api/respuestas/encuesta/guardar
 /api/respuestas/encuesta/asignar-alumnos
 /api/respuestas/encuesta/listado
