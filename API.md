@@ -2,13 +2,13 @@
 
 /api/publica/respuestas/encuesta/detalle?token=  
 /api/publica/respuestas/encuesta/actualizar-respuestas?id=  
-/api/respuestas/encuesta/guardar
-/api/respuestas/encuesta/asignar-alumnos
-/api/respuestas/encuesta/listado
-/api/respuestas/encuesta/listado?idEncuesta=
-/api/respuestas/encuesta/listadoPor?anho=' + anho + '&semestre=' + semestre
-/api/respuestas/encuesta/buscarPor?nombreYApellido=' + nombreYApellido + '&dni=' + dni + '&idEncuesta=' + idEncuesta + '&cantidadASaltear=' + cantidadASaltear
-/api/respuestas/encuesta/cantidadPor?nombreYApellido=' + nombreYApellido + '&dni=' + dni + '&idEncuesta=' + idEncuesta
+/api/respuestas/encuesta/guardar  
+/api/respuestas/encuesta/asignar-alumnos  
+/api/respuestas/encuesta/listado  
+/api/respuestas/encuesta/listado?idEncuesta=  
+/api/respuestas/encuesta/listadoPor?anho=' + anho + '&semestre=' + semestre  
+/api/respuestas/encuesta/buscarPor?nombreYApellido=' + nombreYApellido + '&dni=' + dni + '&idEncuesta=' + idEncuesta + '&cantidadASaltear=' + cantidadASaltear  
+/api/respuestas/encuesta/cantidadPor?nombreYApellido=' + nombreYApellido + '&dni=' + dni + '&idEncuesta=' + idEncuesta  
 
 
 ## Opciones
