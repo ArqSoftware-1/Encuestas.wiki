@@ -34,4 +34,4 @@ RESULTADO: La aplicación tardó aproximadamente 10 minutos en iniciar con todos
 
 ## Conclusión
 
-Al terminar de realizar las pruebas notamos que la aplicación siempre lograba mantenerse viva (más allá de la carga de le diéramos), solamente que al sobrecargarla con tantas peticiones concurrentes respondia de forma más lenta las peticiones produciondo así errores de time out en JMeter.
+Al terminar de realizar las pruebas notamos que la aplicación siempre lograba mantenerse viva (más allá de la carga de le diéramos), solamente que al sobrecargarla con tantas peticiones concurrentes respondia de forma más lenta las peticiones debido a que el CPU se utilizaba al máximo, produciondo así errores de time out en JMeter.
