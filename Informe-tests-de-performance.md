@@ -32,3 +32,6 @@ mem_swappiness: deshabilitado <br />
  
 RESULTADO: La aplicación tardó aproximadamente 10 minutos en iniciar con todos los datos. Tuvo un 25.4% de error cuando empezó a quedarse sin CPU, debido a que el servidor estaba procesando demasiadas peticiones y tardaba mucho en responderlas. Con el comando docker stats se pudo observar que la aplicación llegó a picos de CPU del 20%. Utilizó en promedio 370 MB de Ram y 14% de CPU con un throughtput  de 187 rpm y 52,800 ms de tiempo de respuesta.
 
+## Conclusión
+
+Al terminar de realizar las pruebas notamos que la aplicación siempre lograba mantenerse viva (más allá de la carga de le diéramos), solamente que al sobrecargarla con tantas peticiones concurrentes respondia de forma más lenta las peticiones produciondo así errores de time out en JMeter.
