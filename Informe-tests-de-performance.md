@@ -4,7 +4,7 @@ Las primeras pruebas realizadas fueron con 100, 200 y 500 usuarios con un rump-u
  
 Las pruebas realizadas con 1000 usuarios y 180 de ramp-up tampoco dieron problemas, llegó a un pico máximo de 60% de CPU y un pico máximo de RAM de 150 MB. En promedio se utilizó un 50% de CPU, 130 MB de RAM, un tiempo de respuesta de 28.9 ms y 133 rpm (throughput).
  
-Las pruebas que empezaron a fallar fueron las realizadas con 1000 usuarios y con un ramp-up de 30 segundos donde algunas consultas que contestaban las encuestas lanzaron un error de time out. Llegó a un pico máximo de 98% de CPU y un pico máximo de RAM de 900 MB. En promedio se utilizó un 90% de CPU, 500 MB de RAM, un tiempo de respuesta de 4370 ms y 128 rpm (throughput).
+Las pruebas que empezaron a fallar fueron las realizadas con 1000 usuarios y con un ramp-up de 30 segundos donde algunas consultas que contestaban las encuestas lanzaron un error de time out en jmeter, debido a que el servidor estaba demasiada peticiones y tardaba mucho en responderlas. Llegó a un pico máximo de 98% de CPU y un pico máximo de RAM de 900 MB. En promedio se utilizó un 90% de CPU, 500 MB de RAM, un tiempo de respuesta de 4370 ms y 128 rpm (throughput).
  
 Mas pruebas realizadas:
  
@@ -14,7 +14,7 @@ Ram: 1000 mb
 CPU: 1 núcleo utilizando el 100%
 mem_swappiness: deshabilitado
  
-La aplicación no inicia ya que se queda sin memoria mientras carga los usuarios, minimo necesita alrededor de 1.4gb.
+RESULTADO: La aplicación no inicia ya que se queda sin memoria mientras carga los usuarios, minimo necesita alrededor de 1.4gb.
  
 2-
 Ramp up: 120
@@ -22,7 +22,7 @@ Ram: 1400 mb
 CPU: 1 núcleo utilizando el 100%
 mem_swappiness: deshabilitado
  
-En esta prueba no hubo fallas, la aplicación se comportó correctamente. Utilizó un promedio de 180 MB de RAM y un promedio de uso de CPU del 23%. Finalizada la prueba el throughtput fue de 333 rpm y el tiempo de respuesta promedio fue de 1,380 ms.
+RESULTADO: En esta prueba no hubo fallas, la aplicación se comportó correctamente. Utilizó un promedio de 180 MB de RAM y un promedio de uso de CPU del 23%. Finalizada la prueba el throughtput fue de 333 rpm y el tiempo de respuesta promedio fue de 1,380 ms.
  
 3-
 Ramp up: 120
@@ -30,5 +30,5 @@ Ram: 1400 mb
 CPU: 1 núcleo utilizando el 20%
 mem_swappiness: deshabilitado
  
-La aplicación tardó aproximadamente 10 minutos en iniciar con todos los datos. Tuvo un 25.4% de error cuando empezó a quedarse sin CPU, con el comando docker stats se pudo observar que la aplicación llegó a picos de CPU del 20%. Utilizó en promedio 370 MB de Ram y 14% de CPU con un throughtput  de 187 rpm y 52,800 ms de tiempo de respuesta.
+RESULTADO: La aplicación tardó aproximadamente 10 minutos en iniciar con todos los datos. Tuvo un 25.4% de error cuando empezó a quedarse sin CPU, con el comando docker stats se pudo observar que la aplicación llegó a picos de CPU del 20%. Utilizó en promedio 370 MB de Ram y 14% de CPU con un throughtput  de 187 rpm y 52,800 ms de tiempo de respuesta.
 
