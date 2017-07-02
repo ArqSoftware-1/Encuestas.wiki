@@ -6,7 +6,7 @@ Las pruebas realizadas con 1000 usuarios y 180 de ramp-up tampoco dieron problem
  
 Las pruebas que empezaron a fallar fueron las realizadas con 1000 usuarios y con un ramp-up de 30 segundos donde algunas consultas que contestaban las encuestas lanzaron un error de time out en JMeter, debido a que el servidor estaba procesando demasiadas peticiones y tardaba mucho en responderlas. Llegó a un pico máximo de 98% de CPU y un pico máximo de RAM de 900 MB. En promedio se utilizó un 90% de CPU, 500 MB de RAM, un tiempo de respuesta de 4370 ms y 128 rpm (throughput).
  
-**Mas pruebas realizadas**:
+**Mas pruebas realizadas con 1000 usuarios concurrentes**:
  
 **1-** <br />
 Ramp up: 120 <br />
@@ -30,5 +30,5 @@ Ram: 1400 mb <br />
 CPU: 1 núcleo utilizando el 20% <br />
 mem_swappiness: deshabilitado <br />
  
-RESULTADO: La aplicación tardó aproximadamente 10 minutos en iniciar con todos los datos. Tuvo un 25.4% de error cuando empezó a quedarse sin CPU, con el comando docker stats se pudo observar que la aplicación llegó a picos de CPU del 20%. Utilizó en promedio 370 MB de Ram y 14% de CPU con un throughtput  de 187 rpm y 52,800 ms de tiempo de respuesta.
+RESULTADO: La aplicación tardó aproximadamente 10 minutos en iniciar con todos los datos. Tuvo un 25.4% de error cuando empezó a quedarse sin CPU, debido a que el servidor estaba procesando demasiadas peticiones y tardaba mucho en responderlas, con el comando docker stats se pudo observar que la aplicación llegó a picos de CPU del 20%. Utilizó en promedio 370 MB de Ram y 14% de CPU con un throughtput  de 187 rpm y 52,800 ms de tiempo de respuesta.
 
