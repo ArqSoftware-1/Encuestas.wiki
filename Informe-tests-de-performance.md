@@ -8,7 +8,7 @@ Las pruebas que empezaron a fallar fueron las realizadas con 1000 usuarios y con
  
 **Mas pruebas realizadas**:
  
-**1-**
+**1-** <br />
 Ramp up: 120 <br />
 Ram: 1000 mb <br />
 CPU: 1 núcleo utilizando el 100% <br />
@@ -16,7 +16,7 @@ mem_swappiness: deshabilitado <br />
  
 RESULTADO: La aplicación no inicia ya que se queda sin memoria mientras carga los usuarios, minimo necesita alrededor de 1.4gb.
  
-**2-**
+**2-** <br />
 Ramp up: 120 <br />
 Ram: 1400 mb <br />
 CPU: 1 núcleo utilizando el 100% <br />
@@ -24,7 +24,7 @@ mem_swappiness: deshabilitado <br />
  
 RESULTADO: En esta prueba no hubo fallas, la aplicación se comportó correctamente. Utilizó un promedio de 180 MB de RAM y un promedio de uso de CPU del 23%. Finalizada la prueba el throughtput fue de 333 rpm y el tiempo de respuesta promedio fue de 1,380 ms.
  
-**3-**
+**3-** <br />
 Ramp up: 120 <br />
 Ram: 1400 mb <br />
 CPU: 1 núcleo utilizando el 20% <br />
