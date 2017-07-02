@@ -9,10 +9,10 @@ Las pruebas que empezaron a fallar fueron las realizadas con 1000 usuarios y con
 **Mas pruebas realizadas**:
  
 1-
-Ramp up: 120
-Ram: 1000 mb
-CPU: 1 núcleo utilizando el 100%
-mem_swappiness: deshabilitado
+Ramp up: 120 
+Ram: 1000 mb 
+CPU: 1 núcleo utilizando el 100% 
+mem_swappiness: deshabilitado 
  
 RESULTADO: La aplicación no inicia ya que se queda sin memoria mientras carga los usuarios, minimo necesita alrededor de 1.4gb.
  
