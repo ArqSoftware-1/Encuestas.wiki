@@ -17,18 +17,18 @@ mem_swappiness: deshabilitado <br />
 RESULTADO: La aplicación no inicia ya que se queda sin memoria mientras carga los usuarios, minimo necesita alrededor de 1.4gb.
  
 2-
-Ramp up: 120
-Ram: 1400 mb
-CPU: 1 núcleo utilizando el 100%
-mem_swappiness: deshabilitado
+Ramp up: 120 <br />
+Ram: 1400 mb <br />
+CPU: 1 núcleo utilizando el 100% <br />
+mem_swappiness: deshabilitado <br />
  
 RESULTADO: En esta prueba no hubo fallas, la aplicación se comportó correctamente. Utilizó un promedio de 180 MB de RAM y un promedio de uso de CPU del 23%. Finalizada la prueba el throughtput fue de 333 rpm y el tiempo de respuesta promedio fue de 1,380 ms.
  
 3-
-Ramp up: 120
-Ram: 1400 mb
-CPU: 1 núcleo utilizando el 20%
-mem_swappiness: deshabilitado
+Ramp up: 120 <br />
+Ram: 1400 mb <br />
+CPU: 1 núcleo utilizando el 20% <br />
+mem_swappiness: deshabilitado <br />
  
 RESULTADO: La aplicación tardó aproximadamente 10 minutos en iniciar con todos los datos. Tuvo un 25.4% de error cuando empezó a quedarse sin CPU, con el comando docker stats se pudo observar que la aplicación llegó a picos de CPU del 20%. Utilizó en promedio 370 MB de Ram y 14% de CPU con un throughtput  de 187 rpm y 52,800 ms de tiempo de respuesta.
 
