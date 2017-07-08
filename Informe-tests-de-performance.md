@@ -1,4 +1,4 @@
-Las pruebas fueron realizadas con **JMeter** Y **Docker**, este último fue configurado inicialmente con un procesador de 1 núcleo y 2gb de RAM. Se probó con un máximo de 1000 usuarios concurrentes y un ramp-up que varió de 180 segundos a 30 segundos. La mayoría de los datos se observaron a través del comando docker stats que muestra los recursos utilizados por un container, salvo el tiempo promedio de respuesta y el throughput que fueron sacados de new relic.
+Las pruebas fueron realizadas con **JMeter** Y **Docker**, este último fue configurado inicialmente con un procesador de 1 núcleo y 1gb de RAM. Se probó con un máximo de 1000 usuarios concurrentes y un ramp-up que varió de 180 segundos a 30 segundos. La mayoría de los datos se observaron a través del comando docker stats que muestra los recursos utilizados por un container, salvo el tiempo promedio de respuesta y el throughput que fueron sacados de new relic.
  
 Las primeras pruebas realizadas fueron con 100, 200 y 500 usuarios con un rump-up de 180 segundos. No hubo errores ni grandes consumo de recursos. La aplicación seguia funcionando normalmente.
  
@@ -34,4 +34,4 @@ RESULTADO: La aplicación tardó aproximadamente 10 minutos en iniciar con todos
 
 ## Conclusión
 
-Al terminar de realizar las pruebas notamos que la aplicación siempre lograba mantenerse viva (más allá de la carga de le diéramos), solamente que al sobrecargarla con tantas peticiones concurrentes respondia de forma más lenta las peticiones debido a que el CPU se utilizaba al máximo, produciondo así errores de time out en JMeter.
+Al terminar de realizar las pruebas notamos que la aplicación siempre lograba mantenerse viva (más allá de la carga que le diéramos), solamente que al sobrecargarla con tantas peticiones concurrentes respondía de forma más lenta las peticiones, debido a que el CPU se utilizaba al máximo, produciendo así errores de time out en JMeter.
