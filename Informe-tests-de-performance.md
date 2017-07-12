@@ -35,3 +35,5 @@ RESULTADO: La aplicación tardó aproximadamente 10 minutos en iniciar con todos
 ## Conclusión
 
 Al terminar de realizar las pruebas notamos que la aplicación siempre lograba mantenerse viva (más allá de la carga que le diéramos), solamente que al sobrecargarla con tantas peticiones concurrentes respondía de forma más lenta las peticiones, debido a que el CPU se utilizaba al máximo, produciendo así errores de time out en JMeter.
+
+## Tests de performance con HAProxy
