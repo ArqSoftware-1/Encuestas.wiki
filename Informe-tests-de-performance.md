@@ -37,3 +37,8 @@ RESULTADO: La aplicación tardó aproximadamente 10 minutos en iniciar con todos
 Al terminar de realizar las pruebas notamos que la aplicación siempre lograba mantenerse viva (más allá de la carga que le diéramos), solamente que al sobrecargarla con tantas peticiones concurrentes respondía de forma más lenta las peticiones, debido a que el CPU se utilizaba al máximo, produciendo así errores de time out en JMeter.
 
 ## Tests de performance con HAProxy
+
+Las siguientes pruebas fueron ejecutadas con los mismos recursos que las anteriores pero con 2 aplicaciones. El algoritmo utilizado para el equilibrio de carga fue round-robin
+
+**2-**<br />
+RESULTADO: En esta prueba nuevamente no hubo fallas pero notamos mejoras, una de las aplicaciones llego a un promedio de  95 MB de RAM y la otra llego a 140 MB, el promedio de CPU fue de un 16% y un 10% respectivamente, el throughtput para ambas fue de 229 rpm y el tiempo de respuesta fue de 203 ms y 229 ms para la otra app.
