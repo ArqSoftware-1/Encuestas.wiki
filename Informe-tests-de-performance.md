@@ -49,9 +49,9 @@ mem_swappiness: deshabilitado <br />
 RESULTADO: En esta primer prueba volvió a fallar pero hubo una pequeña mejora en la cantidad de RAM necesaria para iniciar, se necesito como mínimo 1.1gb.
 
 **2-**<br />
-Ramp up: 120 
-Ram: 1400 mb 
-CPU: 1 núcleo utilizando el 100% 
-mem_swappiness: deshabilitado 
+Ramp up: 120 <br />
+Ram: 1400 mb <br />
+CPU: 1 núcleo utilizando el 100% <br />
+mem_swappiness: deshabilitado <br />
 
 RESULTADO: En esta prueba nuevamente no hubo fallas pero notamos mejoras, una de las aplicaciones llego a un promedio de  95 MB de RAM y la otra llego a 140 MB, el promedio de CPU fue de un 16% y un 10% respectivamente, el throughtput para ambas fue de 229 rpm y el tiempo de respuesta fue de 203 ms y 229 ms para la otra app.
