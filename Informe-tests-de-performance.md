@@ -55,3 +55,11 @@ CPU: 1 núcleo utilizando el 100% <br />
 mem_swappiness: deshabilitado <br />
 
 RESULTADO: En esta prueba nuevamente no hubo fallas pero notamos mejoras, una de las aplicaciones llego a un promedio de  95 MB de RAM y la otra llego a 140 MB, el promedio de CPU fue de un 16% y un 10% respectivamente, el throughtput para ambas fue de 229 rpm y el tiempo de respuesta fue de 203 ms y 229 ms para la otra app.
+
+**3-** <br />
+Ramp up: 120 <br />
+Ram: 1400 mb <br />
+CPU: 1 núcleo utilizando el 20% <br />
+mem_swappiness: deshabilitado <br />
+ 
+RESULTADO: Notamos que hubo una mejora en el promedio de uso de RAM que fue de 160 y 170 MB, el tiempo de respuesta mejoro notablemente a 5,120 ms y 8,270 ms, de igual manera mejoro el throughtput que fue de 99 rpm y 96 respectivamente. A pesar de las mejoras la aplicación comenzó a fallar ya que hubo casos en que ambas app no llegaban a recuperarse a tiempo
