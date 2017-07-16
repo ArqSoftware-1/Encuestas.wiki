@@ -68,6 +68,7 @@ RESULTADO: Notamos que hubo una mejora en el promedio de uso de RAM que fue de 1
 
 La primer prueba fue realizada con una app.
 
+**1-** <br />
 Ramp up: 600 <br />
 Ram: 1400 mb <br />
 CPU: 1 núcleo utilizando el 100% <br />
@@ -75,6 +76,7 @@ mem_swappiness: deshabilitado <br />
 
 RESULTADO: En esta prueba se uso un promedio de memoria de 120 MB, se utilizo en promedio un 13% de CPU, tuvo un tiempo de respuesta de 35 ms y un throughtput  de 197 rpm. No se registraron errores.
 
+**2-** <br />
 Ramp up: 600 <br />
 Ram: 1400 mb <br />
 CPU: 1 núcleo utilizando el 50% <br />
@@ -84,7 +86,7 @@ RESULTADO: En esta prueba se uso un promedio de memoria de 110 MB, se utilizo en
 
 La primer pruebas realizadas con dos app.
 
-
+**1-** <br />
 Ramp up: 600 <br />
 Ram: 1400 mb <br />
 CPU: 1 núcleo utilizando el 100% <br />
@@ -92,7 +94,7 @@ mem_swappiness: deshabilitado <br />
 
 RESULTADO: En esta prueba se uso un promedio de memoria de 120 MB para una app y 110 MB para la otra, se utilizo en promedio un 9% y 6% de CPU, tuvo un tiempo de respuesta de 31 ms y 55 ms, un throughtput  de 119 rpm para las dos app. No se registraron errores.
 
-
+**2-** <br />
 Ramp up: 600 <br />
 Ram: 1400 mb <br />
 CPU: 1 núcleo utilizando el 50% <br />
