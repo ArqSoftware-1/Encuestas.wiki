@@ -62,4 +62,40 @@ Ram: 1400 mb <br />
 CPU: 1 núcleo utilizando el 20% <br />
 mem_swappiness: deshabilitado <br />
  
-RESULTADO: Notamos que hubo una mejora en el promedio de uso de RAM que fue de 160 y 170 MB, el tiempo de respuesta mejoro notablemente a 5,120 ms y 8,270 ms, de igual manera mejoro el throughtput que fue de 99 rpm y 96 respectivamente. A pesar de las mejoras la aplicación comenzó a fallar ya que hubo casos en que ambas app no llegaban a recuperarse a tiempo
+RESULTADO: Notamos que hubo una mejora en el promedio de uso de RAM que fue de 160 y 170 MB, el tiempo de respuesta mejoro notablemente a 5,120 ms y 8,270 ms, de igual manera mejoro el throughtput que fue de 99 rpm y 96 respectivamente. A pesar de las mejoras la aplicación comenzó a fallar ya que hubo casos en que ambas app no llegaban a recuperarse a tiempo.
+
+**Pruebas Con 10 minutos**
+
+La primer prueba fue realizada con una app.
+
+Ramp up: 600 <br />
+Ram: 1400 mb <br />
+CPU: 1 núcleo utilizando el 100% <br />
+mem_swappiness: deshabilitado <br />
+
+RESULTADO: En esta prueba se uso un promedio de memoria de 120 MB, se utilizo en promedio un 13% de CPU, tuvo un tiempo de respuesta de 35 ms y un throughtput  de 197 rpm. No se registraron errores.
+
+Ramp up: 600 <br />
+Ram: 1400 mb <br />
+CPU: 1 núcleo utilizando el 50% <br />
+mem_swappiness: deshabilitado <br />
+
+RESULTADO: En esta prueba se uso un promedio de memoria de 110 MB, se utilizo en promedio un 17% de CPU, tuvo un tiempo de respuesta de 49 ms y un throughtput  de 230 rpm. No se registraron errores.
+
+La primer pruebas realizadas con dos app.
+
+
+Ramp up: 600 <br />
+Ram: 1400 mb <br />
+CPU: 1 núcleo utilizando el 100% <br />
+mem_swappiness: deshabilitado <br />
+
+RESULTADO: En esta prueba se uso un promedio de memoria de 120 MB para una app y 110 MB para la otra, se utilizo en promedio un 9% y 6% de CPU, tuvo un tiempo de respuesta de 31 ms y 55 ms, un throughtput  de 119 rpm para las dos app. No se registraron errores.
+
+
+Ramp up: 600 <br />
+Ram: 1400 mb <br />
+CPU: 1 núcleo utilizando el 50% <br />
+mem_swappiness: deshabilitado <br />
+
+RESULTADO: En esta prueba se uso un promedio de memoria de 590 MB para una app y 600 MB para la otra, se utilizo en promedio un 12% y 17% de CPU, tuvo un tiempo de respuesta de 1,890 ms y 791 ms, un throughtput  de 58 rpm y 64 rpm. No se registraron errores.
