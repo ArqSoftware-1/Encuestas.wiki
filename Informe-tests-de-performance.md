@@ -32,10 +32,6 @@ mem_swappiness: deshabilitado <br />
  
 RESULTADO: La aplicación tardó aproximadamente 10 minutos en iniciar con todos los datos. Tuvo un 25.4% de error cuando empezó a quedarse sin CPU, debido a que el servidor estaba procesando demasiadas peticiones y tardaba mucho en responderlas. Con el comando docker stats se pudo observar que la aplicación llegó a picos de CPU del 20%. Utilizó en promedio 370 MB de Ram y 14% de CPU con un throughtput  de 187 rpm y 52,800 ms de tiempo de respuesta.
 
-## Conclusión
-
-Al terminar de realizar las pruebas notamos que la aplicación siempre lograba mantenerse viva (más allá de la carga que le diéramos), solamente que al sobrecargarla con tantas peticiones concurrentes respondía de forma más lenta las peticiones, debido a que el CPU se utilizaba al máximo, produciendo así errores de time out en JMeter.
-
 ## Tests de performance con HAProxy
 
 Las siguientes pruebas fueron ejecutadas con los mismos recursos que las anteriores pero con 2 aplicaciones. El algoritmo utilizado para el equilibrio de carga fue round-robin.
@@ -46,7 +42,7 @@ Ram: 1000 mb <br />
 CPU: 1 núcleo utilizando el 100% <br />
 mem_swappiness: deshabilitado <br />
 
-RESULTADO: En esta primer prueba volvió a fallar pero hubo una pequeña mejora en la cantidad de RAM necesaria para iniciar, se necesito como mínimo 1.1gb.
+RESULTADO: Al igual que en la prueba con una aplicación, no pudo iniciarya que se queda sin memoria mientras carga los usuarios, minimo necesita alrededor de 1.4gb.
 
 **2-**<br />
 Ramp up: 120 <br />
@@ -54,7 +50,7 @@ Ram: 1400 mb <br />
 CPU: 1 núcleo utilizando el 100% <br />
 mem_swappiness: deshabilitado <br />
 
-RESULTADO: En esta prueba nuevamente no hubo fallas pero notamos mejoras, una de las aplicaciones llego a un promedio de  95 MB de RAM y la otra llego a 140 MB, el promedio de CPU fue de un 16% y un 10% respectivamente, el throughtput para ambas fue de 229 rpm y el tiempo de respuesta fue de 203 ms y 229 ms para la otra app.
+RESULTADO: En esta prueba nuevamente no hubo fallas pero notamos mejoras, una de las aplicaciones llego a un promedio de 95 MB de RAM y la otra llego a 140 MB, el promedio de CPU fue de un 16% y un 10% respectivamente, el throughtput para ambas fue de 229 rpm y el tiempo de respuesta fue de 203 ms y 229 ms para la otra app.
 
 **3-** <br />
 Ramp up: 120 <br />
@@ -101,3 +97,9 @@ CPU: 1 núcleo utilizando el 50% <br />
 mem_swappiness: deshabilitado <br />
 
 RESULTADO: En esta prueba se uso un promedio de memoria de 590 MB para una app y 600 MB para la otra, se utilizo en promedio un 12% y 17% de CPU, tuvo un tiempo de respuesta de 1,890 ms y 791 ms, un throughtput  de 58 rpm y 64 rpm. No se registraron errores.
+
+
+## Conclusión
+
+Al terminar de realizar las pruebas notamos que la aplicación siempre lograba mantenerse viva (más allá de la carga que le diéramos), solamente que al sobrecargarla con tantas peticiones concurrentes respondía de forma más lenta las peticiones, debido a que el CPU se utilizaba al máximo, produciendo así errores de time out en JMeter.
+En las pruebas de HA con dos app notamos mejoras claras en tiempo de respuestas lo que producia muchos menos errores de timeout por parte de JMeter.
